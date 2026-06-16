@@ -68,9 +68,6 @@ Both machines were already on the same local Wi-Fi network (`192.168.0.0/24`), s
 
 Before installing anything, I documented the state of both machines to have a clear baseline.
 
-![Server accessed via SSH](images/fig02_server_ssh_baseline.jpg)
-*Server accessed via SSH before any VPN software is installed.*
-
 #### Server — System Info
 
 ```
@@ -108,9 +105,6 @@ Tue May 26 19:30:42 UTC 2025 x86_64 GNU/Linux
 ```
 
 IP address: `192.168.0.106` (wlan)
-
-![Client system information](images/fig03_client_system_info.jpg)
-*Client system information (fastfetch).*
 
 #### Client — Open Ports (before VPN)
 
